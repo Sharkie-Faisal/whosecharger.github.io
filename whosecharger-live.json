@@ -1,0 +1,148 @@
+{
+  "entries": [
+    {
+      "key": "econ_reward_mult",
+      "value": "1.0"
+    },
+    {
+      "key": "daily_enabled",
+      "value": "true"
+    },
+    {
+      "key": "event_id",
+      "value": ""
+    },
+    {
+      "key": "event_text",
+      "value": ""
+    },
+    {
+      "key": "event_start",
+      "value": ""
+    },
+    {
+      "key": "event_end",
+      "value": ""
+    },
+    {
+      "key": "event_coin_mult",
+      "value": "1"
+    },
+    {
+      "key": "latest_version",
+      "value": "1.0.0"
+    },
+    {
+      "key": "min_version",
+      "value": "1.0.0"
+    },
+    {
+      "key": "iv_enabled",
+      "value": "true"
+    },
+    {
+      "key": "mon_iv_first",
+      "value": "5"
+    },
+    {
+      "key": "mon_iv_interval",
+      "value": "3"
+    },
+    {
+      "key": "mon_cd",
+      "value": "120"
+    },
+    {
+      "key": "banner_enabled",
+      "value": "true"
+    },
+    {
+      "key": "banner_menus",
+      "value": "true"
+    },
+    {
+      "key": "banner_gameplay",
+      "value": "true"
+    },
+    {
+      "key": "mon_rw_cap",
+      "value": "0"
+    },
+    {
+      "key": "wb_enabled",
+      "value": "true"
+    },
+    {
+      "key": "wb_first",
+      "value": "3"
+    },
+    {
+      "key": "wb_every",
+      "value": "2"
+    },
+    {
+      "key": "wb_size",
+      "value": "auto"
+    },
+    {
+      "key": "ao_enabled",
+      "value": "false"
+    },
+    {
+      "key": "ao_min_sessions",
+      "value": "3"
+    },
+    {
+      "key": "ao_cooldown",
+      "value": "240"
+    },
+    {
+      "key": "ao_min_away",
+      "value": "30"
+    },
+    {
+      "key": "iv_test_pct",
+      "value": "0"
+    },
+    {
+      "key": "iv_test_interval",
+      "value": "3"
+    },
+    {
+      "key": "iv_test_cd",
+      "value": "120"
+    },
+    {
+      "key": "wb_test_enabled",
+      "value": "false"
+    },
+    {
+      "key": "ao_test_enabled",
+      "value": "false"
+    },
+    {
+      "key": "review_enabled",
+      "value": "true"
+    },
+    {
+      "key": "review_after_level",
+      "value": "8"
+    },
+    {
+      "key": "review_min_days",
+      "value": "90"
+    },
+    {
+      "key": "target_fps",
+      "value": "60"
+    },
+    {
+      "key": "agent_note",
+      "value": ""
+    },
+    {
+      "key": "maintenance_mode",
+      "value": "false"
+    }
+  ]
+}
